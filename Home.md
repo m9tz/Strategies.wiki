@@ -11,13 +11,28 @@ good when sidemoving market
 
 ### Trend Follow
 Vortex 
-https://en.wikipedia.org/wiki/Vortex_indicator
+https://www.investopedia.com/terms/v/vortex-indicator-vi.asp
 
 continuation of an existing trend and changing trends
 start a trade when the hightprice of the first candel is in the bodyrange of one of the next candels (so dont start to early)
 
+### vwap
+closing on the otherside of vwap
+
 ### Momentum
 ATR 
 ATR sets the moneyvolume to be investet and the starting stoploss
+
+## strategie
+
+vwap: candel close on the other side (only close must not open)
+AND
+vortex cross 1 (or 2) candels later
+IS
+Trendchange
+
+take position 
+
+
 
 
