@@ -31,8 +31,8 @@ vortex cross 1 (or 2) candels later
 IS
 Trendchange
 
-take position 
-
+## take position 
+mit StopLoss = Low[0] - 2 * ATR(5, Close[1] - 2*ATR(5), und High[0] - 3*ATR(5) 
 
 
 
