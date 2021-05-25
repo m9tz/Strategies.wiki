@@ -16,3 +16,7 @@ close < ma9L
 
 tsl=ma9H 
 when price > ma9H+2*(ma9H-ma9L)
+
+## sl
+
+sl=ma26
