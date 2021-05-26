@@ -8,7 +8,7 @@
 or do the otherway round for buy short
 
 
-close > ma26 and ma9H
+`close > ma26 and ma9H`
 
 ## sell 
 
