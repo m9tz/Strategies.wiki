@@ -1,7 +1,7 @@
 ## indicators
 
-* ma9H hoch
-* ma9L tief
+* ma9H high
+* ma9L low
 * ma26 ohlc4
 
 ## buy (long)
