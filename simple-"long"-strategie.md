@@ -4,7 +4,9 @@
 * ma9L tief
 * ma26 ohlc4
 
-## buy
+## buy (long)
+or do the otherway round for buy short
+
 
 close > ma26 and ma9H
 
