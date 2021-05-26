@@ -8,11 +8,12 @@
 or do the otherway round for buy short
 
 
-`close > ma26 and ma9H`
+`buy if 
+   close > (ma26 and ma9H)`
 
 ## sell 
-
-close < ma9L
+`sell if
+   close < ma9L`
 
 ## tsl 
 
